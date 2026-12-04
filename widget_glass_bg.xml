@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Основное тёмное стекло -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="27dp"/>
+            <gradient
+                android:type="linear"
+                android:angle="315"
+                android:startColor="#A64A4A4D"
+                android:centerColor="#C52D2D30"
+                android:endColor="#D91B1B1E"/>
+            <stroke
+                android:width="1dp"
+                android:color="#65EAEAEA"/>
+        </shape>
+    </item>
+
+    <!-- Верхний стеклянный блик -->
+    <item android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="27dp"/>
+            <gradient
+                android:type="linear"
+                android:angle="315"
+                android:startColor="#38FFFFFF"
+                android:centerColor="#12FFFFFF"
+                android:endColor="#00FFFFFF"/>
+        </shape>
+    </item>
+
+</layer-list>

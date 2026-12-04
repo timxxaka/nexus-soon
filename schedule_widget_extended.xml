@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="17dp"
+    android:background="@drawable/widget_glass_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/dayText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Понедельник"
+            android:textColor="#EAEAEA"
+            android:textSize="12sp"
+            android:maxLines="1"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NEXUS"
+            android:textColor="#99FFFFFF"
+            android:textSize="9sp"
+            android:letterSpacing="0.2"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/liveText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="17dp"
+        android:text="СЕЙЧАС"
+        android:textColor="#BFEAEAEA"
+        android:textSize="10sp"
+        android:letterSpacing="0.2"/>
+
+    <TextView
+        android:id="@+id/lessonText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Геометрия"
+        android:textColor="#FFFFFFFF"
+        android:textSize="25sp"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1"
+        android:ellipsize="end"/>
+
+    <TextView
+        android:id="@+id/timerText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="ОСТАЛОСЬ ДО КОНЦА"
+        android:textColor="#BFEAEAEA"
+        android:textSize="10sp"
+        android:letterSpacing="0.15"/>
+
+    <Chronometer
+        android:id="@+id/clockText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:textColor="#FFFFFFFF"
+        android:textSize="37sp"
+        android:format="%s"
+        android:fontFamily="monospace"/>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="5dp"
+        android:layout_marginTop="15dp"
+        android:max="100"
+        android:progress="45"
+        android:progressTint="#EAEAEA"
+        android:progressBackgroundTint="#45FFFFFF"/>
+
+    <TextView
+        android:id="@+id/nextText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="Следующее занятие"
+        android:textColor="#BFEAEAEA"
+        android:textSize="11sp"
+        android:maxLines="2"
+        android:ellipsize="end"/>
+
+</LinearLayout>
